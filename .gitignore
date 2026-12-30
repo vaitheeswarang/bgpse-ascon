@@ -1,0 +1,9 @@
+.venv/
+build/
+__pycache__/
+*.pyc
+data/
+results/
+bgpse/local_entropy_interval.json
+tools/
+published_results/streams/

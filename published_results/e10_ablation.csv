@@ -1,0 +1,13 @@
+part,variant,npcr_mean,uaci_mean,npcr_pass,uaci_pass,median_ms,nist_tests_failed,nist_failed_names,nist_sequences,status
+variants,S (two-pass SIV),99.60780673556859,33.43003080613214,0.95,0.9,0.913788,,,,
+variants,"N (nonce only, no Pass 1)",4.538243611653646,1.5214077486191964,0.0,0.0,0.243937,,,,
+variants,F (fast-SIV),99.6082305908203,33.4861962478405,0.9666666666666667,0.9666666666666667,0.484898,,,,
+variants,v2 chain core alone (no tag),99.60841708713109,33.47536377086099,0.9,0.9833333333333333,1.376322,,,,
+variants,v2 chain core + Ascon-N,99.60678100585938,33.48834358165467,0.95,0.9,1.632704,,,,
+reduced_rounds_INSECURE,"pa=12, pb=8",,,,,1.019621,0,,200,
+reduced_rounds_INSECURE,"pa=8, pb=6",,,,,0.799167,0,,200,
+reduced_rounds_INSECURE,"pa=6, pb=4",,,,,0.575959,0,,200,
+reduced_rounds_INSECURE,"pa=6, pb=3",,,,,0.464074,0,,200,
+reduced_rounds_INSECURE,"pa=4, pb=2",,,,,0.354184,0,,200,
+reduced_rounds_INSECURE,"pa=2, pb=1",,,,,0.240848,0,,200,
+mlkem,hybrid ML-KEM session key,,,,,,,,,skipped (liboqs-python not installed)

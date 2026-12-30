@@ -1,0 +1,25 @@
+{
+ "official_aead128_kat": {
+  "cases": 1089,
+  "mismatches": 0,
+  "tamper_rejected": 1089,
+  "tamper_expected": 1089
+ },
+ "official_hash256_kat": {
+  "cases": 1025,
+  "mismatches": 0
+ },
+ "random_vs_pure_python": {
+  "cases": 100000,
+  "mismatches": 0
+ },
+ "pyascon": {
+  "status": "not available",
+  "reason": "No module named 'ascon'"
+ },
+ "pytest_core": {
+  "returncode": 0,
+  "tail": "282 passed in 0.36s"
+ },
+ "conformant": true
+}

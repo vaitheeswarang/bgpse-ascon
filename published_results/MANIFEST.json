@@ -1,0 +1,22 @@
+{
+ "e01_sensitivity.csv": "fcef10118964306267263e638b0e9c33e1bb7b95fd70eb45583478c22490e741",
+ "e02_key_counter.csv": "727559ed2a6ed623e2d3059273841acef578c9c1c874df1fcd2a9cc09c7caca3",
+ "e03_image_statistics.csv": "5eab005c0990201835605a1aa7defc567ace34455c14d3787b231e9dd0d44a42",
+ "e03_nist.csv": "f507b2e3cb7566a7ba97fab60de932782ae9667eec353dac65fec7dbbc699032",
+ "e04_conformance.json": "66f243f3d5c4c0a0a07bddd3b1d6f42c9518b5f389ec1cbea5938cd79eff7ba3",
+ "e05_attacks.csv": "4a57a321f859b9ca3f24fdf460799bab6968f54c1fdd1f4ac5925d04612282f4",
+ "e06_cost.csv": "906d165c0edd59112161569265602e812128fdbd66827d731d05ea2553a38a97",
+ "e07_loss.csv": "c32e9b662ca880d186760a9fc6df12529d0b302e711173c15678da69316eebbf",
+ "e07_udp_loopback.csv": "7d3d9ebd45edc3ca453c46cf16f7e022314ebdf3ef6c8e5f19ba5b2f461194ab",
+ "e08_network_model.csv": "c59b16c8a1f68a1dd6c7809b6fbd3deb48d06667bc4af2a0bdcf0e83e4ca1230",
+ "e09_ledger.csv": "e89db3056f9b47339cd7f9fbb63f37ed9ab17f12ac228cc4c6ce5e3ed3820fce",
+ "e10_ablation.csv": "6f727d6d352f92b067689afc1f9e0bcdedc229c0203d141ce4bf854e92557d6e",
+ "e11_embedded.json": "717c0bc2300a1be7267ffab0a064dcaf9469ed2c45bb8f179a81163b36087fdf",
+ "fig_cost.png": "5256e8394995c6be31e63a2b22ecaa77199ec6999f129535a9d01f89cff4436b",
+ "fig_ledger.png": "6ecff0fddc395dbe49ebd123d774cb2a52322f412de268607dfaf97c26bdeb82",
+ "fig_loss.png": "41ff502a0ef06441a7098c41d91c591fbd7f45c11689d54acb5eddc9f3d7f349",
+ "fig_sensitivity.png": "eadf9d151ad7e2480ef3bcb47d9e862c58b92cb8e755bcea7b0bc29cfc9af491",
+ "report.md": "3f3d533b31ed9c5a682de88a8b3bce211f4f1d66f626694c7041328e3a03a91b",
+ "status.json": "31927726923db590ec1f57ae9f7ee4e4d59357c78a3bcb7d8a525ae314a51269",
+ "sysinfo.json": "33cb2e4c692d7766e961757030b24975ba2d87194942b869a736f22129c01f6f"
+}

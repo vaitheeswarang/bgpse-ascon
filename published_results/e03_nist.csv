@@ -1,0 +1,10 @@
+test,sequences,proportion,lo,hi,proportion_ok,uniformity_p,uniformity_ok,inputs
+Frequency,1000,0.984,0.9805607203664686,0.9994392796335314,True,0.9276768839911863,True,zeros;ones;impulse;ramp;checkerboard;natural_like
+BlockFrequency,1000,0.991,0.9805607203664686,0.9994392796335314,True,0.00960298887284092,True,zeros;ones;impulse;ramp;checkerboard;natural_like
+Runs,1000,0.988,0.9805607203664686,0.9994392796335314,True,0.2557046597269988,True,zeros;ones;impulse;ramp;checkerboard;natural_like
+LongestRun,1000,0.993,0.9805607203664686,0.9994392796335314,True,0.583144747384847,True,zeros;ones;impulse;ramp;checkerboard;natural_like
+Rank,1000,0.991,0.9805607203664686,0.9994392796335314,True,0.20118901706134648,True,zeros;ones;impulse;ramp;checkerboard;natural_like
+DFT,1000,0.997,0.9805607203664686,0.9994392796335314,True,0.8074117032795375,True,zeros;ones;impulse;ramp;checkerboard;natural_like
+Serial,2000,0.9905,0.9833254213616139,0.996674578638386,True,0.8905815111584136,True,zeros;ones;impulse;ramp;checkerboard;natural_like
+ApproximateEntropy,1000,0.989,0.9805607203664686,0.9994392796335314,True,0.6100696406067296,True,zeros;ones;impulse;ramp;checkerboard;natural_like
+CumulativeSums,2000,0.9835,0.9833254213616139,0.996674578638386,True,0.11138885593207007,True,zeros;ones;impulse;ramp;checkerboard;natural_like

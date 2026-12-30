@@ -1,0 +1,130 @@
+{
+ "name": "quick",
+ "seed": 42,
+ "sizes": [
+  256,
+  512
+ ],
+ "limit_per_dataset": 4,
+ "e01": {
+  "pairs_per_image": 1,
+  "schemes": [
+   "S",
+   "N",
+   "F",
+   "Ascon-fixed-nonce",
+   "AES-256-GCM-fixed-nonce",
+   "v2-2r",
+   "v2-1r"
+  ]
+ },
+ "e02": {
+  "pairs_per_image": 1
+ },
+ "e03": {
+  "nist_sequences": 20,
+  "nist_bits": 1000000,
+  "ctr_values": 20
+ },
+ "e04": {
+  "random_cases": 300
+ },
+ "e05": {
+  "tamper_trials": 300,
+  "reuse_pairs": 5
+ },
+ "e06": {
+  "reps": 7,
+  "warmup": 2,
+  "threads": [
+   1,
+   2
+  ],
+  "tile_sizes_kib": [
+   1,
+   4,
+   16,
+   64
+  ],
+  "governance_reps": 3
+ },
+ "e07": {
+  "losses": [
+   0.0,
+   0.01,
+   0.03,
+   0.05,
+   0.1
+  ],
+  "trials": 2,
+  "B": 1024,
+  "images": 3,
+  "udp_check": true
+ },
+ "e08": {
+  "rate_mbps": 20,
+  "delay_ms": 20,
+  "jitter_ms": 4,
+  "frames": 5,
+  "B": 1024,
+  "netns": false
+ },
+ "e09": {
+  "validators": [
+   4,
+   7
+  ],
+  "batch_max": [
+   50
+  ],
+  "n_tx": 200,
+  "reps": 1,
+  "epochs": [
+   1,
+   4,
+   16,
+   64
+  ],
+  "fault_validators": [
+   4
+  ],
+  "port_base": 20000
+ },
+ "e10": {
+  "zero_nist_sequences": 10,
+  "round_pairs": [
+   [
+    12,
+    8
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    4,
+    2
+   ]
+  ]
+ },
+ "e11": {},
+ "e12": {
+  "pairs_per_image": 1,
+  "key_trials": 100,
+  "tamper_trials": 60,
+  "loss_images": 2,
+  "loss_trials": 2,
+  "losses": [
+   0.0,
+   0.01,
+   0.03,
+   0.05,
+   0.1
+  ],
+  "speed_reps": 5
+ }
+}
